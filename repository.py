@@ -34,7 +34,7 @@ events = [
     },
     {
         "id": 2,
-        "title": "Atelier Architecture REST & Python",
+        "title": "Atelier Architecture REST et Python",
         "description": "Mise en pratique d'APIs web avec Flask.",
         "date": "2026-12-18T10:00:00",
         "location": "Salle B204",
